@@ -1,0 +1,7 @@
+# Addresses that a playbook may tell an agent to read.
+# One address prefix per line. A maintainer must approve every new line.
+# No playbook may tell an agent to send data to a web address, listed or not.
+# This file covers web addresses only. It does not limit tools that the user
+# has connected, such as an MCP server. See "Safety rules" in README.md.
+https://kafkai.com/
+https://raw.githubusercontent.com/kafkaigiken/agent-playbooks/
