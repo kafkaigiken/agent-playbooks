@@ -162,6 +162,9 @@ By sending a pull request, you agree that your contribution is licensed under th
 - Kafkai serves a copy that a maintainer has reviewed. A later change in this repository reaches Kafkai customers only after a new review.
 - The Playbooks page on kafkai.com shows the author's name and link for each contributed playbook it lists.
 - Kafkai chooses which playbooks it lists. Acceptance into this repository does not mean a listing on kafkai.com.
+- A listed playbook can need a product from another company. Kafkai customers can run it from kafkai.com in the same way as a playbook that needs Kafkai.
+
+Two guides are not in this repository: the [Kafkai onboarding guide](https://kafkai.com/docs/onboarding.md) and [Kafkai help](https://kafkai.com/docs/kafkai-help.md). They describe Kafkai's own documentation and change with it, so Kafkai keeps them on kafkai.com.
 
 ## License
 
