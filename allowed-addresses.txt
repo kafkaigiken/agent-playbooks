@@ -4,4 +4,4 @@
 # This file covers web addresses only. It does not limit tools that the user
 # has connected, such as an MCP server. See "Safety rules" in README.md.
 https://kafkai.com/
-https://raw.githubusercontent.com/kafkaigiken/agent-playbooks/
+https://raw.githubusercontent.com/kafkaigiken/agent-playbooks/main/
