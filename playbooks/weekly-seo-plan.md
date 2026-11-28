@@ -78,7 +78,7 @@ Pick at most three keywords to write about next. Prefer high search volume with 
 
 Run this step only when `backlinks.site.as_of` is in the last 7 days: a full research run or a backlink update finished in that time. Otherwise skip it and give that date. Never call `kafkai_update_backlinks` unless the user asks and agrees to its price.
 
-Call `kafkai_get_backlink_changes` with `competitor_domain="all"` and `days=7`. Read gains and losses from `period_totals`. Do not subtract one total from another. `data_from` and `data_to` are the days the counts cover. When they are `null` or do not reach into the period, a zero means "not measured", not "no change".
+Call `kafkai_get_backlink_changes` with `competitor_domain="all"` and `days=7`. Read gains and losses from `period_totals`. Do not subtract one total from another. When `period_totals` is `null`, Kafkai did not measure those days: say so and give `data_to`, and do not report "no change". When `period_covered` is shorter than 7 days, name the days it covers.
 
 Then call `kafkai_get_link_gaps` with `limit=20`: sites that link to two or more competitors but not to the user. Skip this call when the project has fewer than two competitors. Name at most three sites worth contacting.
 
