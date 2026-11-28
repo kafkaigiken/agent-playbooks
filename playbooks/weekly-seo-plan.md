@@ -25,7 +25,7 @@ The playbook is free. The Kafkai data that the agent reads costs credits.
 | Step 5: Search Console | About 3 |
 | Every step | About 43 |
 
-A skipped step costs nothing. A call that fails or is refused is not charged. A call that returns an empty answer still costs its call fee of 1 or 2 credits, so skip a call when the step says to skip it.
+A skipped step costs nothing. A call that fails or is refused is not charged. A call that Kafkai cannot answer because the data is missing is not charged either: the response then carries `no_data` with the reason. A call that returns an empty answer from data that exists still costs its call fee of 1 or 2 credits, so skip a call when the step says to skip it.
 
 A research update is not part of the plan. It costs 500 credits for the site plus 350 credits for each competitor, and only the user starts one.
 

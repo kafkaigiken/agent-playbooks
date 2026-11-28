@@ -28,7 +28,7 @@ The playbook is free. The Kafkai data that the agent reads costs credits.
 | Steps 3 to 8 | Free |
 | Every step | About 20 |
 
-Each figure is the most that the call can cost. A call that returns fewer rows costs less. A call that returns no rows still costs 1 credit.
+Each figure is the most that the call can cost. A call that returns fewer rows costs less. A call that returns no rows from data that exists still costs 1 credit. A call that Kafkai cannot answer because the data is missing is not charged: the response then carries `no_data` with the reason.
 
 A skipped step costs nothing. A call that fails or is refused is not charged.
 
