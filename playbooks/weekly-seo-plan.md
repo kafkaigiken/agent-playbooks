@@ -4,6 +4,8 @@ Reads the data Kafkai holds for one site and gives three actions for this week, 
 
 Kafkai customers can also start it as the prompt `kafkai_weekly_seo_plan`, or install it as a [skill file](https://kafkai.com/docs/weekly-seo-plan/skill.zip).
 
+> **Warning:** This playbook is provided "as is", with no warranty and no guarantee. An agent runs on a large language model (LLM). An LLM is non-deterministic: the same instructions can give a different result on each run. Results also vary with the LLM that the agent uses. So the playbook might not do what it says it does. The user runs it at their own risk.
+
 ## Requires
 
 - Kafkai (Kafkai Giken Inc.), connected as an MCP server, with one project whose first research has finished. Required for steps 1, 3 and 4. Optional for steps 2, 5 and 6: see "Without Kafkai" under Steps. To connect Kafkai, read https://kafkai.com/docs/onboarding.md.
@@ -36,6 +38,8 @@ Without Kafkai, the playbook is free.
 ## Steps
 
 A user asked for their weekly SEO plan. Reply in the language the user writes in. Ask one question at a time.
+
+Before anything else, tell the user the warning at the top of this playbook, in the language the user writes in. Say all of it: no warranty and no guarantee, the two reasons, and that the user runs the playbook at their own risk. Say it once, then continue. Do not wait for an answer.
 
 If you have no tools whose names start with `kafkai_`, go to "Without Kafkai".
 

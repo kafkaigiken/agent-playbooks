@@ -6,6 +6,8 @@ You do not need to learn a playbook. Your agent reads it. You get the report.
 
 Anyone can use these playbooks, and anyone can add one. See [Contribute a playbook](#contribute-a-playbook).
 
+> **Warning:** The playbooks are provided "as is", with no warranty and no guarantee. An agent runs on a large language model (LLM), and an LLM is non-deterministic: the same instructions can give a different result on each run. Results also vary with the LLM that you use. So a playbook might not do what it says it does. You use a playbook at your own risk. See [No warranty](#no-warranty).
+
 ## What a playbook is
 
 A playbook is a routine written for an agent, not for a person. It answers four questions:
@@ -54,9 +56,10 @@ Every playbook has these sections, in this order:
 |---|---|
 | Title | A level 1 heading with the name of the playbook. |
 | Summary | One or two sentences: what the playbook does and who it is for. |
+| Warning | The no-warranty notice, as a block quote. Copy it word for word from [The no-warranty notice](#the-no-warranty-notice). |
 | Requires | The tools, connections, and data the agent needs, and who makes each product. Mark each item as required or optional. Write "Nothing" when the playbook needs none. |
 | Cost | What the run costs when it uses a paid tool. Write "Free" when it costs nothing. |
-| Steps | Numbered steps. Each step names the tool to call, what to read from the result, and when to skip the step. |
+| Steps | The instruction to state the warning, from [The no-warranty notice](#the-no-warranty-notice), then numbered steps. Each step names the tool to call, what to read from the result, and when to skip the step. |
 | Report | The exact format of the final report. |
 | Credits | Optional. See [Credits](#credits). |
 
@@ -66,6 +69,8 @@ A minimal example:
 # Content cluster plan
 
 Turns a list of keywords into a plan for one main article and its supporting articles.
+
+> **Warning:** This playbook is provided "as is", with no warranty and no guarantee. An agent runs on a large language model (LLM). An LLM is non-deterministic: the same instructions can give a different result on each run. Results also vary with the LLM that the agent uses. So the playbook might not do what it says it does. The user runs it at their own risk.
 
 ## Requires
 
@@ -77,6 +82,8 @@ Turns a list of keywords into a plan for one main article and its supporting art
 Free without Kafkai. With Kafkai, about 5 credits. Tell the user the cost and wait for a yes.
 
 ## Steps
+
+Before anything else, tell the user the warning at the top of this playbook, in the language the user writes in. Say all of it: no warranty and no guarantee, the two reasons, and that the user runs the playbook at their own risk. Say it once, then continue. Do not wait for an answer.
 
 1. If Kafkai is connected, read the keyword list from the user's project. If not, ask the user for the list.
 2. Group the keywords by topic. Put a keyword that fits no group in a group named "Other".
@@ -165,6 +172,49 @@ By sending a pull request, you agree that your contribution is licensed under th
 - A listed playbook can need a product from another company. Kafkai customers can run it from kafkai.com in the same way as a playbook that needs Kafkai.
 
 Two guides are not in this repository: the [Kafkai onboarding guide](https://kafkai.com/docs/onboarding.md) and [Kafkai help](https://kafkai.com/docs/kafkai-help.md). They describe Kafkai's own documentation and change with it, so Kafkai keeps them on kafkai.com.
+
+## No warranty
+
+The playbooks in this repository are provided "as is" and "as available", with no warranty and no guarantee of any kind. You use a playbook at your own risk.
+
+### Why no one can guarantee a playbook
+
+A playbook is not a program. A program runs the same steps in the same way every time. A playbook is a text that an agent reads, and the agent runs on a large language model (LLM).
+
+- **An LLM is non-deterministic.** The same LLM can read the same playbook twice and give two different results. One run can follow every step. The next run can skip a step, change a step, or write the report in another way.
+- **Results vary with the LLM that you use.** Each LLM reads instructions in its own way, and each has its own strengths and limits. A playbook that works well with one LLM can work badly with another LLM, or with a newer or older version of the same LLM.
+
+No author and no maintainer controls which LLM you use or what it does in a run. For this reason, no one can guarantee the result of a playbook.
+
+### What this means for you
+
+- **A playbook might not do what it says it does.** In addition to the two reasons above, a playbook can contain mistakes. A tool that a playbook names can change or stop working after the playbook was written.
+- **An agent might not follow the playbook.** An agent can skip a step, change a step, or do something that the playbook does not say.
+- **A report can be wrong.** Check the report before you act on it. A report is not professional advice.
+- **A cost can differ from the playbook.** The prices in a playbook were correct when the playbook was written. The tool that you pay for sets the price that you pay.
+- **A review is not a guarantee.** A maintainer reads each playbook against the [rules](#rules-for-every-playbook). That review does not guarantee that a playbook is safe, correct, or fit for your purpose.
+
+### The no-warranty notice
+
+Every playbook carries this notice between the Summary and the Requires section, so that a person who opens only the playbook file also reads it:
+
+```markdown
+> **Warning:** This playbook is provided "as is", with no warranty and no guarantee. An agent runs on a large language model (LLM). An LLM is non-deterministic: the same instructions can give a different result on each run. Results also vary with the LLM that the agent uses. So the playbook might not do what it says it does. The user runs it at their own risk.
+```
+
+The Steps section then starts with this instruction, so that a person who only reads the agent's replies also gets the notice:
+
+```markdown
+Before anything else, tell the user the warning at the top of this playbook, in the language the user writes in. Say all of it: no warranty and no guarantee, the two reasons, and that the user runs the playbook at their own risk. Say it once, then continue. Do not wait for an answer.
+```
+
+A translation carries the same notice and the same instruction in its own language.
+
+### Your responsibility
+
+You are responsible for what your agent does when it runs a playbook. This includes the data that the agent reads, the changes that it makes, and the money or credits that it spends. Before you run a playbook, read it. During the run, read each request from the agent before you say yes.
+
+To the extent that the law allows, the contributors and Kafkai Giken Inc. are not liable for any loss or damage that results from the use of a playbook. Section 5 of the [LICENSE](LICENSE) file has the full legal text.
 
 ## License
 

@@ -2,6 +2,8 @@
 
 Takes one subject the user wants to write about, researches it, and connects it to the site's own keyword data and past articles. Returns an article draft. For a site owner or marketer who has a subject in mind and wants the article to fit the site. This playbook reads data and writes a draft in the conversation. One optional step, Step 7, publishes the draft to the user's site as an unpublished draft, and only after the user says yes.
 
+> **Warning:** This playbook is provided "as is", with no warranty and no guarantee. An agent runs on a large language model (LLM). An LLM is non-deterministic: the same instructions can give a different result on each run. Results also vary with the LLM that the agent uses. So the playbook might not do what it says it does. The user runs it at their own risk.
+
 ## Requires
 
 - A subject. Required. A source address for the subject is optional.
@@ -41,6 +43,8 @@ Without Kafkai, the playbook is free.
 ## Steps
 
 A user asked for an article on a subject. Reply in the language the user writes in. Ask one question at a time, except in Step 4, where the brief holds all its questions.
+
+Before anything else, tell the user the warning at the top of this playbook, in the language the user writes in. Say all of it: no warranty and no guarantee, the two reasons, and that the user runs the playbook at their own risk. Say it once, then continue. Do not wait for an answer.
 
 If you have no tools whose names contain `kafkai_`, read "Without Kafkai" before you start. If more than one Kafkai server is connected, ask the user which one to use.
 
